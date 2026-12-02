@@ -16,3 +16,12 @@ node_modules/
 __pycache__/
 .venv/
 venv/
+
+# test / verification artifacts
+scripts/smoke.mjs
+scripts/smoke.out
+scripts/browser-check.out
+scripts/shots/
+dev-server.log
+dist/
+preview-server.log
